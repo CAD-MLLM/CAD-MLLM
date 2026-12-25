@@ -82,6 +82,14 @@ unzip Omni-CAD.zip
 cd ..
 ```
 
+> **Note for existing downloads:** `Omni-CAD.zip` has been updated to fix incomplete/duplicated entries in a subset of `txt/*.json` shards (`599,499` unique captions across all 100 shards). If you previously downloaded `Omni-CAD.zip`, you do not need to re-download the full archive (`json/` is unchanged)—simply update `txt/` via:
+> ```bash
+> cd ./data/Omni-CAD
+> wget https://huggingface.co/datasets/jingwei-xu-00/Omni-CAD/resolve/main/txt.zip
+> unzip -o txt.zip
+> cd ../..
+> ```
+
 The directory structure should look like this:
 
 ```
