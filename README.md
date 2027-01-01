@@ -178,7 +178,7 @@ python3 occ_render.py --src ../data/Omni-CAD/step --num -1
 cd ..
 ```
 
-You may use `.ply` file format to render the image with other renderers for simplicity.
+For soft shadows and smoother edges, replace `occ_render.py` with [`raster_render.py`](scripts/raster_render.py) above (requires a C++17 compiler). It also accepts `.ply` meshes, but STEP preserves curved surfaces better.
 
 ```
 cd ./data/Omni-CAD
